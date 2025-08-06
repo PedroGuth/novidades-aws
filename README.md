@@ -4,7 +4,7 @@
 
 ---
 
-## 🗞️ Última Edição: 3 de Dezembro de 2024
+## 🗞️ Última Edição: 5 de Agosto de 2025
 
 ### 🎯 Sobre Este Projeto
 
@@ -20,7 +20,32 @@ Este repositório contém notebooks Jupyter otimizados para apresentar novidades
 
 ## 📋 Índice de Notícias
 
-### 🆕 **Edição #001 - 15/07/2025**
+### 🆕 **Edição #001 - 05/08/2025**
+
+#### 🚀 OpenAI GPT-OSS: A Revolução Open-Weight!
+- **Status**: ✅ **COMPLETO**
+- **Arquivo**: [`openai_gpt_oss_notebook.json`](./openai_gpt_oss_notebook.json)
+- **Tema**: Primeiros modelos de raciocínio open-weight da história
+- **Destaque**: Transparência total com Chain-of-Thought visível
+- **Regiões**: Global - Hugging Face
+- **Link Oficial**: [OpenAI GPT-OSS Blog](https://openai.com/index/introducing-gpt-oss/)
+
+**🎯 Principais Pontos:**
+- Licença Apache 2.0 - uso comercial livre
+- GPT-OSS-120B (80GB) e GPT-OSS-20B (16GB)
+- Performance igual a modelos fechados
+- Linha de raciocínio 100% transparente
+- Segurança comprovada contra fine-tuning malicioso
+
+**💰 Impacto Revolucionário:**
+- Primeiro modelo de raciocínio open-weight
+- Democratização global da IA avançada
+- Economia de milhões em licenças
+- Soberania digital para todos os países
+
+---
+
+### 🆕 **Edição #002 - 15/07/2025**
 
 #### 🚀 Amazon S3 Vectors: O Armazém de Vetores da AWS!
 - **Status**: ✅ **COMPLETO**
@@ -44,7 +69,7 @@ Este repositório contém notebooks Jupyter otimizados para apresentar novidades
 
 ---
 
-### 🆕 **Edição #002 - 03/12/2024**
+### 🆕 **Edição #003 - 03/12/2024**
 
 #### 🚀 Amazon Aurora DSQL: O Banco de Dados que Nunca Para!
 - **Status**: ✅ **COMPLETO**
@@ -71,11 +96,14 @@ Este repositório contém notebooks Jupyter otimizados para apresentar novidades
 
 ## 📰 Histórico de Edições
 
-### 📅 **Dezembro 2024:**
-- **03/12**: Amazon Aurora DSQL - Banco SQL distribuído serverless
+### 📅 **Agosto 2025:**
+- **05/08**: OpenAI GPT-OSS - Revolução open-weight
 
 ### 📅 **Julho 2025:**
 - **15/07**: Amazon S3 Vectors - Armazenamento de vetores nativo
+
+### 📅 **Dezembro 2024:**
+- **03/12**: Amazon Aurora DSQL - Banco SQL distribuído serverless
 
 ---
 
@@ -83,4 +111,4 @@ Este repositório contém notebooks Jupyter otimizados para apresentar novidades
 
 ---
 
-*Última atualização: 3 de Dezembro de 2024*
+*Última atualização: 5 de Agosto de 2025*
